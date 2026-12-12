@@ -68,12 +68,12 @@ const fr = {
   'review.back': 'Retour au vocabulaire',
   'review.progress': '{i} / {n}',
   'conj.title': 'Conjugaison',
-  'conj.search': 'Chercher un verbe (ex. hablar)',
+  'conj.search': 'Chercher un verbe (hablar, parler…)',
   'conj.loading': 'Chargement des verbes…',
   'conj.loadError': 'Impossible de charger les verbes.',
   'conj.suggestions': 'Suggestions de verbes',
   'conj.noResult': 'Aucun verbe trouvé.',
-  'conj.hint': 'Tape un verbe à l’infinitif. {n} verbes disponibles.',
+  'conj.hint': 'Tape un verbe en espagnol ou en français. {n} verbes disponibles.',
   'conj.unknown': '« {verb} » n’est pas un verbe connu.',
   'conj.back': 'Nouvelle recherche',
   'conj.models': 'Modèles de conjugaison',
@@ -119,6 +119,9 @@ const fr = {
   'settings.import.invalid': 'Fichier invalide.',
   'settings.import.tooNew': 'Ce fichier vient d’une version plus récente de l’app.',
   'settings.offline': 'Prêt pour une utilisation hors ligne.',
+  'about.title': 'Crédits',
+  'about.translations': 'Traductions des verbes (données modifiées : filtrées, et corrigées à la main pour les verbes courants) :',
+  'about.conjugation': 'Conjugaison :',
 }
 
 const en: typeof fr = {
@@ -184,12 +187,12 @@ const en: typeof fr = {
   'review.back': 'Back to vocabulary',
   'review.progress': '{i} / {n}',
   'conj.title': 'Conjugation',
-  'conj.search': 'Search a verb (e.g. hablar)',
+  'conj.search': 'Search a verb (hablar, parler…)',
   'conj.loading': 'Loading verbs…',
   'conj.loadError': 'Could not load the verbs.',
   'conj.suggestions': 'Verb suggestions',
   'conj.noResult': 'No verb found.',
-  'conj.hint': 'Type a verb in the infinitive. {n} verbs available.',
+  'conj.hint': 'Type a verb in Spanish or in French. {n} verbs available.',
   'conj.unknown': '“{verb}” is not a known verb.',
   'conj.back': 'New search',
   'conj.models': 'Conjugation models',
@@ -235,6 +238,9 @@ const en: typeof fr = {
   'settings.import.invalid': 'Invalid file.',
   'settings.import.tooNew': 'This file comes from a newer version of the app.',
   'settings.offline': 'Ready for offline use.',
+  'about.title': 'Credits',
+  'about.translations': 'Verb translations (modified data: filtered, and hand-corrected for common verbs):',
+  'about.conjugation': 'Conjugation:',
 }
 
 export type MessageKey = keyof typeof fr

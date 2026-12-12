@@ -68,6 +68,33 @@ export default function Settings() {
           </p>
         )}
       </section>
+
+      <section className="section credits">
+        <h2>{t('about.title')}</h2>
+        <ul>
+          <li>
+            {t('about.translations')}{' '}
+            <a href="https://freedict.org/" target="_blank" rel="noreferrer">
+              FreeDict
+            </a>{' '}
+            ·{' '}
+            <a href="https://www.wiktionary.org/" target="_blank" rel="noreferrer">
+              Wiktionary
+            </a>{' '}
+            ·{' '}
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">
+              CC BY-SA 4.0
+            </a>
+          </li>
+          <li>
+            {t('about.conjugation')}{' '}
+            <a href="https://github.com/jirimracek/conjugate-esp" target="_blank" rel="noreferrer">
+              conjugate-esp
+            </a>{' '}
+            · MIT
+          </li>
+        </ul>
+      </section>
     </>
   )
 }

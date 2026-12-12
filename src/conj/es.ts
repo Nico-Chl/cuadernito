@@ -1,5 +1,8 @@
 import { Conjugator, type ResultTable } from '@jirimracek/conjugate-esp'
 import type { ConjugationTable, Forms, LanguageEngine, MoodDef, TenseDef } from './types'
+import { fold, searchKey } from './fold'
+
+export { fold }
 
 /** Moteur espagnol : générateur à règles MIT (RAE, ~14 000 verbes) + table de temps ci-dessous. */
 
@@ -65,21 +68,6 @@ const SOURCE: Record<string, ['Indicativo' | 'Subjuntivo' | 'Imperativo', string
   'imp.negativo': ['Imperativo', 'Negativo'],
 }
 
-/** Minuscules, sans accents (ñ conservé). Sert à la recherche. */
-export function fold(s: string): string {
-  return s
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/ñ/g, '\u0001')
-    .replace(/\p{M}/gu, '')
-    .replaceAll('\u0001', 'ñ')
-    .trim()
-}
-
-/** Clé de recherche : comme fold(), mais ñ → n pour trouver « añadir » en tapant « anadir ». */
-function searchKey(s: string): string {
-  return fold(s).replaceAll('ñ', 'n')
-}
 
 function toForms(raw: string[] | undefined): Forms {
   const out: Forms = (raw ?? []).map((f) => (f && f !== '-' ? f : null))
